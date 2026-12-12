@@ -1,7 +1,7 @@
 const myQuotes = [
-    { quote: "I like apples and bannanas", author: "George" },
-    { quote: "screaming man", author: "jack" },
-    { quote: "67", author: "Timmy" }
+    { quote: "quote 1: "text 1" },
+    { quote: "quote 2", author: "text 2" },
+    { quote: "quote 3", author: "text 3" }
 ];
 
 // --- END: YOUR CUSTOM QUOTES ---
